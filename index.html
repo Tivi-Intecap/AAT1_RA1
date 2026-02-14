@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index.html</title>
+</head>
+<!-- ESTILOS DE LA PÁGINA -->
+<style>
+    .contenedor{
+        position: relative; 
+    }
+    .imagen_portada_difuminada{
+        background-color: rgba(52, 64, 48, 0.6);
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+    .texto1{
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 20px;
+        overflow: hidden;
+    }
+
+    .buttons_leer_mas{
+        background-color: #3c5d44;
+        padding: 10px 20px;
+        border-radius: 10px;
+        border: none;
+        color: white;
+    }
+    .nav1{
+        text-align: right;
+        list-style: none;
+        padding: 0px;
+        
+    }
+    a{
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+    }
+    li{
+        display: inline;
+    }
+
+        
+</style>
+
+<body>
+
+    <!-- MENÚ DE NAVEGAIÓN -->
+    <nav style="background-color: rgb(192, 124, 35); width: 100%; height: 100px;">
+        <!-- CONTENEDOR_1 -->
+        <div style="background-color: #0e1610; width: 10%; height: 100px; float: left; text-align: center;">
+            <img src="Img/Logo.png" alt="logo" style="width: 60%; padding-top: 10px;">
+        </div>
+        <!-- CONTENEDOR 2 -->
+        <div style="background-color: #0e1610; width: 60%; height: 100px; float: left;">
+            <ul class="nav1" style="padding-top: 25px;">
+                <li style="float: left; padding-left: 10%;">
+                    <a href="index.html" style="color: #cddc39;">INICIO</a>
+                </li>
+                <li style="float: left; padding-left: 10%;"> 
+                    <a href="#pl2">En el mundo</a>
+                </li>
+                <li style="float: left; padding-left: 10%;">
+                    <a href="#pl3">En Guatemala</a>
+                </li>
+                <li style="float: left; padding-left: 10%;">
+                    <a href="#pl4">Te puede interesar..</a>
+                </li>
+            </ul>
+        </div>
+
+        <div style="background-color: #0e1610; width: 30%; height: 100px; float: right;">
+            <h2 style="color: rgb(134, 185, 123); text-align: center; padding-top: 15px;">Guatemala.s.gt</h2>
+        </div>
+    </nav>
+
+    <!-- CONTENEDOR DE IMAGEN -->
+    <header style="width: 100%; height: 400px;">
+        <section class="contenedor" style="width: 100%; height: 400px;">
+            <img  class="imagen-portada" src="Img/Portadas/P1.jpeg" alt="p1" style="width: 100%; height: 400px;">
+
+            <div class="imagen_portada_difuminada"></div>
+
+            <div  class="texto1" style="width: 50%; height: 200px;">
+                <h2>LO ÚLTIMO</h2>
+                <h1>Colombia se está armando con algo sin precedentes: el buque de guerra más poderoso en la historia de Sudamérica</h1>
+            </div>
+
+            <div style="position: absolute; bottom: 10px; right: 10px; padding: 20px;">
+                <a href="https://www.xataka.com/magnet/colombia-se-esta-armando-algo-precedentes-buque-guerra-poderoso-historia-sudamerica" target="_blank" rel="noopener noreferrer" class="buttons_leer_mas">
+                Leer más
+                </a>
+            </div>
+        </section>
+
+        
+    </header>
+    
+    <main>
+        <!-- 2da_PLana -->
+        <section class="contenedor" id="pl2" style="width: 100%; height: 600px;">
+            <article style="background-color: #84ae8e; width: 100%; height: 400px;">
+                <div style="background-color: #84ae8e; width: 100%; height: 200px; text-align: center;"><br>
+                    <h2>En el mundo</h2>
+                    <h3 style="padding-left: 80px; padding-right: 80px;">Tenemos un problema con la IA. Quienes se mostraban más entusiastas al principio empiezan a estar cansados de ella</h3>
+                    <div>
+                        <a href="https://www.xataka.com/empresas-y-economia/eeuu-tiene-problema-sus-centros-datos-para-ia-cada-vez-estados-que-se-oponen-a-construirlos" target="_blank" rel="noopener noreferrer" class="buttons_leer_mas">
+                            Leer más
+                        </a>
+                    </div>
+                </div>
+            </article>
+            <article style="background-color: #0e1610; width: 100%; height: 200px;"></article>
+            <div style="background-color: #3e4640; width: 80%; height: 390px; position: absolute; top: 190px; left: 10%;">
+                <img src="Img/Portadas/P2.jpeg" alt="p2" style="width: 100%; height: 100%;">
+            </div>
+        </section>
+        
+        <!-- 3ra_PLANA -->
+        <section style="background-color:#84ae8e; width: 100%; height: 300px; text-align: center;" id="pl3">
+                <div style="width: 50%; height: 300px; padding:0 20px; background-color: #84ae8e; text-align: left; float: left; box-sizing: border-box;"><br>
+                <h2>En Guatemala</h2>
+                <p>El declive de los soportes físicos es una realidad, pero no ha llegado de golpe ni con un anuncio único, sino como una sucesión de pequeñas retiradas que, sumadas, dibujan un cambio de época..</p>
+                <a href="https://www.xataka.com/cine-y-tv/durante-anos-blu-ray-resistio-al-streaming-ahora-sony-ha-decidido-cerrar-capitulo-sus-grabadoras-domesticas" target="_blank" rel="noopener noreferrer" class="buttons_leer_mas">
+                    Leer más
+                </a>
+                </div>
+
+                <div style="width: 50%; height: 300px; background-color: #84ae8e; float: right;">
+                    <img src="Img/Portadas/P3.jpeg" alt="p3" style="width: 50%; height: 85%; box-sizing: border-box; padding: 0 10px; padding-top: 50px; ">
+                </div>
+
+        </section>
+
+        <!-- 4ta_PLANA -->
+        <section style=" width: 100%; height: 300px; text-align: center;">
+                <div style="width: 50%; height: 300px; padding:0 20px; background-color: #0e1610; text-align: left; float: left; box-sizing: border-box; color: white;"><br>
+                <h2 style="color: #cddc39;">MacBook Air M4</h2>
+                <p>Si quieres un portátil de Apple, ya que es el MacBook más equilibrado y con mejor relación calidad-precio.</p><br><br>
+                <p>Ofrece una experiencia de uso realmente fluida.</p>
+                <p>A tan solo: 859 Euros</p>
+                </div>
+
+                <div style="width: 50%; height: 300px; background-color: #0e1610; float: right;">
+                    <img src="Img/Portadas/comp.jpg" alt="p3" style="width: 50%; height: 85%; box-sizing: border-box; padding: 0 10px; padding-top: 50px; ">
+                </div>
+        </section>
+
+        <!-- 5ta_PLANA -->
+        <section style=" width: 100%; height: 300px; text-align: center;">
+                <div style="width: 50%; height: 300px; padding:0 20px; background-color: #84ae8e; text-align: left; float: right; box-sizing: border-box;"><br>
+                <h2>!Ten Cuidadoo¡</h2>
+                <p>SOFTWARE ESPÍA ¿pre instalado en los Galaxy de Samsung? | Documental. ESto puede causar que tu telefono quede vulnerable a filtración de la información...</p>
+                </div>
+
+                <div style="width: 50%; height: 300px; background-color: #84ae8e; float: left;">
+                    <iframe 
+                        width="90%" 
+                        height="250px"
+                        src="https://www.youtube.com/embed/C_-8iGK9OgM?autoplay=1&mute=1"
+                        allow="autoplay"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+        </section>
+        <!-- MULTI -->
+        <section style="background-color: #a4b0a7; width: 100%; height: 600px;" id="pl4">
+            <div style="background-color: #0e1610; width: 100%; height: 200px; text-align: center; color: #f0f0f0;"><br>
+                <h2 style="color: #cddc39;">
+                    Te puede interesar..
+                </h2>
+                <p style="padding-left: 80px; padding-right: 80px; text-align: center;">
+                    Las noticias más relevantes del momento, tanto internacionales como nacionales, para que estés siempre informado de lo que sucede en el mundo de la tecnología, la ciencia y la innovación. Desde avances en inteligencia artificial hasta descubrimientos científicos, pasando por lanzamientos de productos y eventos tecnológicos, aquí encontrarás todo lo que necesitas saber para estar al día con las últimas tendencias y desarrollos en el mundo de la tecnología.
+                </p>
+            </div>
+
+            <article style="background-color: aqua; width: 100%; height: 700px;">
+                <section style=" background-color: #0e1610; height: 700px; color: white;">
+                    <div style=" width: 33.33%; float: left; height: 100%;">
+                        <img src="Img/Portadas/google.jpeg" alt="p1" width="80%" style="padding: 10%;">
+                        <div style="background-color: #84ae8e; border: 2px solid #333; border-radius: 50px; ">
+                            <h3 style="text-align: center;">Google está preparando un bono que vence en 2126 mientras cierra su mayor operación de deuda: 20.000 millones. Es la primera tecnológica en hacerlo en tres décadas</h3>
+                            <p style="text-align: justify; padding: 10%;">Alphabet acaba de cerrar la mayor operación de deuda de su historia: 20.000 millones de dólares en bonos. Y prepara algo más raro: una emisión en libras que incluye un bono a 100 años. Vence en 2126.</p>
+                        </div>
+                    </div>
+                    <div style=" width: 33.33%; float: left; height: 100%;">
+                        <img src="Img/Portadas/car.jpeg" alt="p2" width="80%" style="padding: 10%;">
+                        <div  style="background-color: #84ae8e; border: 2px solid #333; border-radius: 50px;">
+                            <h3 style="text-align: center;">Los robotaxis no necesitaban conductor, pero han pagando a repartidores para cerrar puertas entreabiertas</h3>
+                            <p style="text-align: justify; padding: 10%;">El problema no es conducir, es poder irse. En el caso que describe TechCrunch, se quedan bloqueados si, al terminar el viaje, un pasajero deja una puerta entreabierta. Waymo confirmó a ambos medios que ese detalle impide que el coche reanude la marcha y complete nuevos trayectos hasta que alguien la cierre correctamente.</p>
+                        </div>
+                    </div>
+                    <div style=" width: 33.33%; float: right; height: 100%;">
+                        <img src="Img/Portadas/rusia.jpeg" alt="p3" width="80%" style="padding: 10%;">
+                        <div style="background-color: #84ae8e;  border: 2px solid #333; border-radius: 50px;"> 
+                            <h3 style="text-align: center;">Rusia está iniciando uno de los mayores experimentos de "independencia" tecnológica de la historia: su propio WeChat</h3>
+                            <p style="text-align: justify; padding: 10%;">Mejor, mucho mejor, Max. En Rusia hay dos apps de mensajería predominantes: Telegram y WhatsApp, pero desde Moscú llevan tiempo impulsando Max. Desde verano del año pasado, todos los móviles y tablets que se venden en el país han de traerla preinstalada. Esta app ha sido desarrollada por VKontakte, el Facebook ruso, cuya control recae de facto en el gobierno ruso.</p>
+                        </div>
+                    </div>
+            </section>
+        </article>
+        </section>
+
+        <section style="width: 100%; height: 600px; background-color: #0e1610; color: white; text-align: center;">
+            <table border="1" style="width: 100%; border-collapse: collapse; text-align: center;">
+                <h2 style="text-align: center;">Comparativa de Especificaciones de Laptops</h2>
+                <thead style="background-color: #2c3e50; color: white;">
+                    <tr>
+                        <th>Especificación</th>
+                        <th>Huawei MateBook D15</th>
+                        <th>MacBook Air 15" (M4)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pantalla</td>
+                        <td>15.6" IPS Full HD (1920x1080)</td>
+                        <td>15.3" Liquid Retina (2880x1864)</td>
+                    </tr>
+                    <tr>
+                        <td>Procesador</td>
+                        <td>Intel Core i5 (10ª/11ª Gen)</td>
+                        <td>Apple M4 (10 núcleos)</td>
+                    </tr>
+                    <tr>
+                        <td>Gráficos</td>
+                        <td>Intel Iris Xe</td>
+                        <td>GPU integrada 10-core</td>
+                    </tr>
+                    <tr>
+                        <td>RAM</td>
+                        <td>8GB / 16GB</td>
+                        <td>16GB unificada</td>
+                    </tr>
+                    <tr>
+                        <td>Almacenamiento</td>
+                        <td>256GB / 512GB SSD</td>
+                        <td>256GB SSD (configurable)</td>
+                    </tr>
+                    <tr>
+                        <td>Sistema Operativo</td>
+                        <td>Windows 10/11</td>
+                        <td>macOS</td>
+                    </tr>
+                    <tr>
+                        <td>Batería</td>
+                        <td>42 Wh</td>
+                        <td>66.5 Wh</td>
+                    </tr>
+                    <tr>
+                        <td>Peso</td>
+                        <td>1.62 kg</td>
+                        <td>1.24 kg</td>
+                    </tr>
+                    <tr>
+                        <td>Puertos</td>
+                        <td>USB-C, 3x USB-A, HDMI</td>
+                        <td>2x Thunderbolt, MagSafe</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+
+    <footer style="background-color: #141f17; width: 100%; height: 250px;">
+        <div style="width: 50%; background-color: #141f17; height: 200px; float: left; box-sizing: border-box; padding: 10px; color: white;">
+            <img src="Img/Logo.png" alt="logo" style="width: 10%; padding: 10px;">
+            <p>
+                Gracias por visitarnos, puedes apoyarnos invitando a más personas a visitar nuestra página. </p>
+        </div><br>
+        <div style="float: right; padding-right: 40px;">
+            <h2 style="color:#cddc39; padding-left: 20px;" >Contactanos</h2>
+            <ul>
+                <li style="color: #f0f0f0;">Telefono: 123-456-7890</li><br><br> 
+                <li style="color: #f0f0f0;">Email: tivid.gt@guat.com</li><br><br>
+                <li style="color: #f0f0f0;">Ubicacion: Calle 23, Guate</li>
+            </ul>
+        </div>
+        <div style="background-color:#141f17; width: 100%; height: 50px; clear: both;"><hr>
+            <p style="color: #f0f0f0; text-align: center; padding-top: px;">Copyright © 2026 Website. All rights reserved</p>
+        </div>
+    </footer>
+    
+    
+</body>
+</html>
